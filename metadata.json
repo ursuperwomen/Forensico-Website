@@ -1,0 +1,11 @@
+{
+  "name": "Forensico",
+  "description": "A premium, secure cybercrime reporting platform with instant tracking and automatic notification to nearby police stations.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
